@@ -1,63 +1,88 @@
 # Rodrigo Andrade
 
-**DevOps Sênior | SRE | AWS | EKS | Kubernetes | CI/CD | Infrastructure as Code**
+**DevOps Sênior | SRE | AWS | Azure | EKS | AKS | Kubernetes | CI/CD | Terraform**
 
-Atuo com engenharia de plataformas, automação, confiabilidade e segurança em ambientes cloud native. Meu foco é construir pipelines, infraestrutura e operações que sejam simples de manter, seguras por padrão, observáveis e preparadas para escala.
+Atuo com engenharia de plataformas, confiabilidade, automação e segurança em ambientes cloud native.
 
-Tenho experiência prática em iniciativas de DevSecOps, SRE, AWS, EKS, Kubernetes, GitHub Actions, CI/CD, automação e infraestrutura como código, sempre priorizando soluções auditáveis, reprodutíveis e alinhadas a boas práticas operacionais.
+Meu trabalho é voltado à construção e evolução de plataformas, pipelines e infraestrutura que sejam **seguras, observáveis, reproduzíveis e simples de operar**, reduzindo trabalho manual e aumentando a confiabilidade das entregas.
+
+Tenho experiência prática com **AWS, Azure, Kubernetes, EKS, AKS, GitHub Actions, Terraform, GitOps, CI/CD, observabilidade e DevSecOps**, atuando desde troubleshooting e resposta a incidentes até desenho de automações, infraestrutura como código e melhoria contínua de ambientes produtivos.
 
 ---
 
 ## Principais áreas de atuação
 
-- **DevOps e CI/CD:** desenho, evolução e manutenção de pipelines com GitHub Actions, controle de permissões, separação de ambientes, approvals e automação de entregas.
-- **Cloud e AWS:** arquitetura operacional em AWS com foco em segurança, custo, confiabilidade, escalabilidade e governança.
-- **Kubernetes e EKS:** operação de clusters, workloads, RBAC, service accounts, ingress, autoscaling, observabilidade, rollout e troubleshooting.
-- **SRE e confiabilidade:** SLIs, SLOs, alertas acionáveis, health checks, rollback, redução de toil e melhoria contínua da operação.
-- **DevSecOps:** least privilege, OIDC, secret management, scanning, hardening de pipelines e redução de riscos de supply chain.
-- **Infrastructure as Code:** automação de infraestrutura com práticas versionadas, revisáveis e reprodutíveis.
+* **DevOps e CI/CD:** desenho e evolução de pipelines, estratégias de promoção entre ambientes, approvals, controle de permissões, automação de releases e integração com plataformas de engenharia.
+* **Cloud:** operação e evolução de ambientes AWS e Azure com foco em segurança, confiabilidade, escalabilidade, governança e custos.
+* **Kubernetes:** operação de clusters EKS e AKS, workloads, RBAC, service accounts, ingress, autoscaling, rollout, troubleshooting e gestão de configurações.
+* **SRE:** observabilidade, SLIs, SLOs, health checks, alertas acionáveis, resposta a incidentes, rollback, redução de toil e melhoria contínua.
+* **DevSecOps:** least privilege, IAM, OIDC, gerenciamento de secrets, scanning, hardening de pipelines e mitigação de riscos de software supply chain.
+* **Infrastructure as Code:** provisionamento e manutenção de infraestrutura versionada, revisável e reproduzível com Terraform.
+* **GitOps:** gerenciamento declarativo de ambientes e workloads, promovendo rastreabilidade, padronização e redução de alterações manuais.
 
 ---
 
 ## Stack e ferramentas
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Cloud e Containers
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonwebservices\&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)
+![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=for-the-badge\&logo=amazoneks\&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-0078D4?style=for-the-badge\&logo=kubernetes\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge\&logo=helm\&logoColor=white)
+
+### Infrastructure as Code e GitOps
+
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge\&logo=terraform\&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge\&logo=argo\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+
+### CI/CD e Automação
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge\&logo=gnubash\&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge\&logo=powershell\&logoColor=white)
+
+### Observabilidade e Sistemas
+
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge\&logo=grafana\&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=prometheus\&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
 
 ---
 
 ## Como eu trabalho
 
-- Prefiro soluções pequenas, incrementais e fáceis de revisar.
-- Trato segurança, observabilidade e rollback como parte do desenho da solução.
-- Busco reduzir operação manual com automação clara e bem documentada.
-- Valorizo pipelines com permissões mínimas, rastreabilidade e baixo risco operacional.
-- Priorizo ambientes cloud native com boas práticas de resiliência, custo e manutenção.
-- Gosto de transformar problemas recorrentes em processos padronizados e reutilizáveis.
+* Prefiro mudanças pequenas, incrementais e fáceis de revisar.
+* Segurança, observabilidade e rollback fazem parte do desenho da solução, não são etapas posteriores.
+* Busco substituir processos manuais e recorrentes por automações claras e auditáveis.
+* Priorizo least privilege, rastreabilidade e separação adequada de responsabilidades.
+* Valorizo documentação técnica que permita entender não apenas **o que** foi feito, mas também **por quê**.
+* Trato incidentes e problemas recorrentes como oportunidades para melhorar processos, automações e arquitetura.
+* Procuro equilibrar confiabilidade, segurança, custo e velocidade de entrega.
 
 ---
 
 ## Interesses atuais
 
-- Plataformas internas para acelerar times de engenharia.
-- GitOps, policy as code e segurança em pipelines.
-- Observabilidade orientada a sintomas e impacto no usuário.
-- EKS em produção, autoscaling, hardening e operabilidade.
-- Automação de processos DevSecOps com foco em governança e velocidade.
+* Platform Engineering e plataformas internas para times de desenvolvimento.
+* GitOps e gerenciamento declarativo de infraestrutura e aplicações.
+* Policy as Code e segurança aplicada ao ciclo de entrega.
+* Observabilidade orientada a sintomas, impacto e experiência do usuário.
+* Kubernetes, EKS e AKS em produção, autoscaling, segurança e operabilidade.
+* DevSecOps e segurança de software supply chain.
+* Automação de operações e processos de engenharia com Python.
+* SRE, confiabilidade e redução de toil operacional.
 
 ---
 
 ## Contato
 
-Aberto para trocar ideias sobre DevOps, SRE, AWS, Kubernetes, CI/CD, automação e engenharia de plataformas.
+Aberto para trocar experiências e ideias sobre **DevOps, SRE, Cloud, Kubernetes, Platform Engineering, CI/CD, DevSecOps e automação**.
 
 <p>
   <a href="mailto:rodrigo.andrade@rfsacloudops.com.br">
