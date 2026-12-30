@@ -14,7 +14,7 @@ Tenho experiência prática com **AWS, Azure, Kubernetes, EKS, AKS, GitHub Actio
 
 | Projeto | O que faz | Uso |
 |---|---|---|
-| [acionamentos-devops-kit](https://github.com/rodrigoandrade82/acionamentos-devops-kit) | Registra, investiga e encerra acionamentos de DevOps e SRE no Git, com validação automática e regras para IA | Gratuito para uso não comercial; [licença e implantação para empresas](mailto:rodrigo.andrade@rfsacloudops.com.br) |
+| [acionamentos-devops-kit](https://github.com/rodrigoandrade82/acionamentos-devops-kit) | Gestão de acionamentos de DevOps, SRE e Infraestrutura no Git, com rastreabilidade, controle de custos e governança de IA | Gratuito para uso não comercial; [licença e implantação para empresas](mailto:rodrigo.andrade@rfsacloudops.com.br) |
 | [validar-sftp-aws-go](https://github.com/rodrigoandrade82/validar-sftp-aws-go) | Valida a conexão com servidores SFTP, com foco em AWS Transfer Family (Go) | Código público |
 | [validar-sftp-aws-ps](https://github.com/rodrigoandrade82/validar-sftp-aws-ps) | Conecta a um servidor SFTP e lista arquivos (PowerShell) | Código público |
 
